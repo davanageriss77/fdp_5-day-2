@@ -479,8 +479,8 @@ st.divider()
 st.markdown(
     """
     <div style="text-align:center;">
-        <h4>PragyanAI</h4>
-        <p>Python & Computer Vision Lab</p>
+        <h4>BEC,BAGALKOTE</h4>
+        <p>Python & Computer Lab</p>
         <p>Learn • Experiment • Build • Deploy</p>
     </div>
     """,
