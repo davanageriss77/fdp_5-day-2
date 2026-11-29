@@ -289,7 +289,6 @@ def reshape_image(image, width=500, height=500):
 # --------------------------------------------------
 # 12. IMAGE ENHANCEMENT
 # --------------------------------------------------
-
 def image_enhancement(
     image,
     colour=1.5,
