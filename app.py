@@ -9,8 +9,8 @@ import numpy as np
 # ==================================================
 
 st.set_page_config(
-    page_title="PragyanAI Image Processing Studio",
-    page_icon="🖼️",
+    page_title="BEC,BGK,DEPT OF MECH",
+    page_icon="PragyanAI_Transperent.png",
     layout="wide"
 )
 
