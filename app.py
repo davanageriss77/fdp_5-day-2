@@ -18,7 +18,7 @@ st.set_page_config(
 # APPLICATION HEADER
 # ==================================================
 
-st.title("🖼️ PragyanAI Image Processing Studio")
+st.title(" BEC  Image Processing Studio")
 
 st.markdown("""
 Explore 12 fundamental Digital Image Processing
