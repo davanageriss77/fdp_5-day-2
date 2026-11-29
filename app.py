@@ -318,7 +318,7 @@ if uploaded_file is not None:
 
         with col1:
 
-            st.subheader("📷 Original Image")
+            st.subheader(" Original Image")
 
             st.image(
                 original_image,
@@ -327,7 +327,7 @@ if uploaded_file is not None:
 
         with col2:
 
-            st.subheader("✨ Processed Image")
+            st.subheader(" Processed Image")
 
             st.image(
                 processed_image,
@@ -340,7 +340,7 @@ if uploaded_file is not None:
         # IMAGE INFORMATION
         # ------------------------------------------
 
-        st.subheader("📊 Image Information")
+        st.subheader(" Image Information")
 
         info1, info2, info3, info4 = st.columns(4)
 
@@ -383,7 +383,7 @@ if uploaded_file is not None:
         )
 
         st.download_button(
-            label="⬇️ Download Processed Image",
+            label="Download Processed Image",
             data=output_buffer.getvalue(),
             file_name="pragyanai_processed_image.png",
             mime="image/png",
@@ -405,7 +405,7 @@ else:
         "to start image processing."
     )
 
-    st.subheader("📚 Available Image Processing Operations")
+    st.subheader("Available Image Processing Operations")
 
     col1, col2, col3 = st.columns(3)
 
