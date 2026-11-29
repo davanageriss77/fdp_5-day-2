@@ -3,8 +3,8 @@ from PIL import Image, ImageFilter, ImageEnhance, ImageOps
 
 
 # ==================================================
-# PRAGYANAI IMAGE PROCESSING MODULE
-# Digital Image Processing using Python and Pillow
+# BEC, BAGALKOTE 
+# DEPT OF MECH ENGG
 # ==================================================
 
 
